@@ -7,9 +7,19 @@ import { DoctorsExplorer } from "@/features/doctors/DoctorsExplorer";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Find Doctors & Medical Specialists",
+  title: "Doctors in Agartala — Book Specialist Appointments",
   description:
-    "Search medical specialists and physicians at Health Max Diagnostic Centre and book in-clinic doctor appointments.",
+    "Consult experienced doctors at HealthMax Diagnostic, Agartala in General Medicine, Obstetrics & Gynaecology, Respiratory Medicine, Pediatrics, and General Surgery. Book online today.",
+  keywords: [
+    "doctors in Agartala",
+    "general physician Agartala",
+    "gynaecologist in Agartala",
+    "pediatrician in Agartala",
+    "general surgeon Agartala",
+    "respiratory medicine doctor Agartala",
+    "doctor booking Agartala",
+    "HealthMax Diagnostic doctors",
+  ],
   path: "/doctors/",
 });
 

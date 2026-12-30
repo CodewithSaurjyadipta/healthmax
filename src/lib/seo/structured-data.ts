@@ -33,9 +33,16 @@ export function buildLocalBusinessJsonLd(
     "@context": "https://schema.org",
     "@type": "DiagnosticLab",
     name: `${BUSINESS_CONFIG.brandName} — ${branch.name}`,
+    image: `${baseUrl}${BUSINESS_CONFIG.defaultOgImagePath}`,
     url: `${baseUrl}/`,
     telephone: branch.phone,
     email: branch.email,
+    priceRange: "₹₹",
+    ...(branch.directionsUrl ? { hasMap: branch.directionsUrl } : {}),
+    areaServed: {
+      "@type": "City",
+      name: `${branch.city}, ${branch.state}`,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: branch.streetAddress,

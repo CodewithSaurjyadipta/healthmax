@@ -14,9 +14,27 @@ import {
 } from "@/lib/seo/structured-data";
 
 export const metadata: Metadata = createPageMetadata({
-  title: `${BUSINESS_CONFIG.brandName} — Diagnostic Centre, Pathology & Doctor Appointments`,
+  title: `${BUSINESS_CONFIG.brandName} Diagnostic Agartala — Pathology, Radiology & Doctor Appointments`,
   description:
-    "HEALTH MAX offers diagnostic tests, preventive health checkup packages, and specialist doctor appointment booking with secure online report access.",
+    "HealthMax Diagnostic at Math Chowmuhani, Agartala offers blood tests, Ultrasound, CT Scan, X-Ray, ECG, 2D ECHO, Holter, FibroScan, Endoscopy, PFT, Uroflowmetry, home sample collection, and specialist doctor appointments.",
+  keywords: [
+    "HealthMax Diagnostic",
+    "Health Max Diagnostic Agartala",
+    "diagnostic centre in Agartala",
+    "pathology lab Agartala",
+    "blood test Agartala",
+    "home sample collection Agartala",
+    "ultrasound in Agartala",
+    "CT scan Agartala",
+    "X-Ray Agartala",
+    "2D ECHO Agartala",
+    "ECG Agartala",
+    "FibroScan Agartala",
+    "Endoscopy Colonoscopy Agartala",
+    "doctor appointment Agartala",
+    "Math Chowmuhani diagnostic centre",
+    "Dhaleswar diagnostic lab Tripura",
+  ],
   path: "/",
 });
 

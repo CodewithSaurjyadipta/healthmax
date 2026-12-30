@@ -10,9 +10,15 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 import { buildLocalBusinessJsonLd } from "@/lib/seo/structured-data";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact & Centres",
+  title: "Contact HealthMax Diagnostic Agartala — Address, Phone & Directions",
   description:
-    "Contact Health Max Diagnostic Centre for address details, operating hours, test preparation questions, and appointment assistance.",
+    "Visit HealthMax Diagnostic at Math Chowmuhani, Traffic Point, opposite SBI Bank, Dhaleswar, Agartala, Tripura 799004. Call +91 60335 15581. Open daily 7:30 AM – 10:00 PM.",
+  keywords: [
+    "HealthMax Diagnostic contact number",
+    "HealthMax Diagnostic Agartala phone",
+    "Math Chowmuhani diagnostic lab location",
+    "diagnostic centre near SBI Bank Dhaleswar",
+  ],
   path: "/contact/",
 });
 

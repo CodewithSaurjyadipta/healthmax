@@ -6,9 +6,15 @@ import { BUSINESS_CONFIG } from "@/lib/config/business";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "About HEALTH MAX Diagnostic Centre",
+  title: "About HealthMax Diagnostic Centre, Agartala",
   description:
-    "Learn about Health Max Diagnostic Centre, our clinical pathology standards, and outpatient consultation process.",
+    "Learn about HealthMax Diagnostic at Math Chowmuhani, Dhaleswar, Agartala, Tripura — open daily 7:30 AM to 10:00 PM for pathology, radiology, cardiology, and specialist doctor consultations.",
+  keywords: [
+    "about HealthMax Diagnostic",
+    "diagnostic centre Dhaleswar Agartala",
+    "pathology lab Tripura",
+    "HealthMax Diagnostic Agartala address",
+  ],
   path: "/about/",
 });
 

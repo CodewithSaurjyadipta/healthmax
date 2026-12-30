@@ -43,8 +43,8 @@ export const BUSINESS_CONFIG = {
   brandName: "HEALTH MAX",
   displayName: "Health Max Diagnostic Centre",
   shortName: "Health Max",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://healthmax.example",
-  canonicalProductionOrigin: "https://healthmax.example",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://healthmaxdiagnostic.com",
+  canonicalProductionOrigin: "https://healthmaxdiagnostic.com",
   supportPhone: "+91 60335 15581",
   supportPhoneHref: "tel:+916033515581",
   /** Owner's WhatsApp number in international digits only. */
@@ -58,7 +58,7 @@ export const BUSINESS_CONFIG = {
     summary:
       "Home sample collection: ₹100 (single visit) · ₹150 (double visit) — up to 5 km",
   },
-  defaultOgImagePath: "/images/og-health-max.png",
+  defaultOgImagePath: "/images/healthmax-centre.jpg",
   primaryBranch: {
     slug: "main-centre",
     code: "MAIN",
@@ -115,8 +115,8 @@ export const BUSINESS_CONFIG = {
       "Uroflowmetry",
     ],
     appointmentUrl: "/doctors/",
-    isPlaceholder: true,
-    isVerified: false,
+    isPlaceholder: false,
+    isVerified: true,
   } satisfies BranchConfig,
   legal: {
     entityName: "[Registered Legal Entity Name Placeholder]",

@@ -7,9 +7,21 @@ import { DiagnosticTestsExplorer } from "@/features/diagnostics/DiagnosticTestsE
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Diagnostic Tests & Blood Tests",
+  title: "Diagnostic Tests, Blood Tests & Imaging in Agartala",
   description:
-    "Browse pathology tests, blood tests, and laboratory services at Health Max with sample requirements and fasting guidance.",
+    "Book CBC, Thyroid, Lipid, LFT, KFT, HbA1c, Ultrasound, CT Scan, X-Ray, 12-Channel ECG, 2D ECHO, Holter, Endoscopy, Colonoscopy, FibroScan, PFT Spirometry, and Uroflowmetry in Agartala.",
+  keywords: [
+    "blood test in Agartala",
+    "CBC test Agartala",
+    "thyroid test Agartala",
+    "lipid profile Agartala",
+    "LFT KFT test Agartala",
+    "ultrasound CT scan X-ray Agartala",
+    "2D ECHO 12 channel ECG Holter Agartala",
+    "FibroScan endoscopy colonoscopy Agartala",
+    "PFT spirometry test Agartala",
+    "uroflowmetry test Agartala",
+  ],
   path: "/diagnostic-tests/",
 });
 

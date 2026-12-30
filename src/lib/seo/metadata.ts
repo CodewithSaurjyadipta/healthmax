@@ -5,18 +5,20 @@ export interface PageSeoInput {
   title: string;
   description: string;
   path: string;
+  keywords?: string[];
   ogImagePath?: string;
   noIndex?: boolean;
 }
 
 /**
  * Generates consistent, unique Next.js Metadata for public pages:
- * title, description, canonical URL, Open Graph, Twitter/X card, and robots.
+ * title, description, keywords, canonical URL, Open Graph, Twitter/X card, and robots.
  */
 export function createPageMetadata({
   title,
   description,
   path,
+  keywords,
   ogImagePath = BUSINESS_CONFIG.defaultOgImagePath,
   noIndex = false,
 }: PageSeoInput): Metadata {
@@ -30,6 +32,7 @@ export function createPageMetadata({
   return {
     title,
     description,
+    ...(keywords && keywords.length > 0 ? { keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
     },
