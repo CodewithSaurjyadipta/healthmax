@@ -16,6 +16,45 @@ import {
 } from "@/lib/supabase/client";
 import { BUSINESS_CONFIG } from "@/lib/config/business";
 
+const CENTRE_VISIT_CATEGORIES = new Set([
+  "radiology & imaging",
+  "cardiology",
+  "pulmonary",
+  "urology",
+]);
+
+const CENTRE_VISIT_KEYWORDS = [
+  "centre visit",
+  "center visit",
+  "ct scan",
+  "x-ray",
+  "xray",
+  "ultrasound",
+  "usg",
+  "mri",
+  "echo",
+  "ecg",
+  "holter",
+  "endoscopy",
+  "colonoscopy",
+  "fibroscan",
+  "spirometry",
+  "pft",
+  "uroflowmetry",
+];
+
+function isCentreVisitOnlyTest(
+  name: string,
+  sampleType: string,
+  categoryName?: string | null,
+): boolean {
+  if (categoryName && CENTRE_VISIT_CATEGORIES.has(categoryName.trim().toLowerCase())) {
+    return true;
+  }
+  const combined = `${name} ${sampleType}`.toLowerCase();
+  return CENTRE_VISIT_KEYWORDS.some((kw) => combined.includes(kw));
+}
+
 function DiagnosticTestDetailContent() {
   const searchParams = useSearchParams();
   const id = searchParams.get("id") ?? "";
@@ -68,6 +107,12 @@ function DiagnosticTestDetailContent() {
       />
     );
   }
+
+  const isCentreVisitOnly = isCentreVisitOnlyTest(
+    test.name,
+    test.sample_type,
+    test.diagnostic_categories?.name,
+  );
 
   return (
     <>
@@ -148,14 +193,25 @@ function DiagnosticTestDetailContent() {
               Chat directly with our centre on WhatsApp to confirm pricing,
               preparation, and your preferred visit time.
             </p>
-            <div className="rounded-[6px] border border-outline-variant bg-surface-low px-3 py-2.5 text-[12px] space-y-1">
-              <p className="font-semibold text-primary-container">
-                Home Collection (up to {BUSINESS_CONFIG.homeCollectionCharges.maxDistanceKm} km)
-              </p>
-              <p className="text-on-surface-variant font-mono tabular-nums">
-                Single visit: ₹{BUSINESS_CONFIG.homeCollectionCharges.singleVisitInr}/- · Double visit: ₹{BUSINESS_CONFIG.homeCollectionCharges.doubleVisitInr}/-
-              </p>
-            </div>
+            {isCentreVisitOnly ? (
+              <div className="rounded-[6px] border border-outline-variant bg-surface-low px-3 py-2.5 text-[12px] space-y-1">
+                <p className="font-semibold text-primary-container">
+                  Centre Visit Only
+                </p>
+                <p className="text-on-surface-variant">
+                  Performed at {BUSINESS_CONFIG.primaryBranch.name}, Math Chowmuhani, Agartala.
+                </p>
+              </div>
+            ) : (
+              <div className="rounded-[6px] border border-outline-variant bg-surface-low px-3 py-2.5 text-[12px] space-y-1">
+                <p className="font-semibold text-primary-container">
+                  Home Collection (up to {BUSINESS_CONFIG.homeCollectionCharges.maxDistanceKm} km)
+                </p>
+                <p className="text-on-surface-variant font-mono tabular-nums">
+                  Single visit: ₹{BUSINESS_CONFIG.homeCollectionCharges.singleVisitInr}/- · Double visit: ₹{BUSINESS_CONFIG.homeCollectionCharges.doubleVisitInr}/-
+                </p>
+              </div>
+            )}
             <WhatsAppBookingButton
               message={`Hello HEALTH MAX, I would like to book the diagnostic test: ${test.name}. Please share pricing and available timing.`}
               fullWidth

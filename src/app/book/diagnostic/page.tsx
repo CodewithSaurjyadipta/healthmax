@@ -29,6 +29,9 @@ export default function BookDiagnosticPage() {
           <p className="font-label text-[12px] font-semibold uppercase tracking-[0.04em] text-primary-container">
             Home Sample Collection Charges (up to {BUSINESS_CONFIG.homeCollectionCharges.maxDistanceKm} km)
           </p>
+          <p className="text-[12px] text-on-surface-variant">
+            Available for blood &amp; pathology samples only. Imaging and procedure tests are performed at the centre.
+          </p>
           <div className="flex items-center justify-between text-on-surface">
             <span>Single Visit</span>
             <span className="font-mono font-semibold text-primary-container tabular-nums">
