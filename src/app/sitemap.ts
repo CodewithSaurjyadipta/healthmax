@@ -1,25 +1,89 @@
 import type { MetadataRoute } from "next";
-import { getCanonicalBaseUrl, getVerifiedBranches } from "@/lib/config/business";
+import { getCanonicalBaseUrl } from "@/lib/config/business";
 
 export const dynamic = "force-static";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+interface PublicRow {
+  id: string;
+  updated_at?: string;
+}
+
+async function fetchPublishedIds(table: "doctors" | "diagnostic_tests"): Promise<PublicRow[]> {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  if (!supabaseUrl || !supabaseKey) return [];
+
+  try {
+    const endpoint = `${supabaseUrl.replace(/\/$/, "")}/rest/v1/${table}?select=id,updated_at&is_active=eq.true&is_published=eq.true`;
+    const res = await fetch(endpoint, {
+      headers: {
+        apikey: supabaseKey,
+        Authorization: `Bearer ${supabaseKey}`,
+      },
+    });
+    if (!res.ok) return [];
+    const data = (await res.json()) as unknown;
+    return Array.isArray(data) ? (data as PublicRow[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = getCanonicalBaseUrl();
-  const routes: Array<{ path: string; priority: number }> = [
-    { path: "/", priority: 1.0 },
-    { path: "/about/", priority: 0.7 },
-    { path: "/contact/", priority: 0.8 },
-    { path: "/diagnostic-tests/", priority: 0.9 },
-    { path: "/doctors/", priority: 0.9 },
-    ...getVerifiedBranches().map((branch) => ({
-      path: `/branches/?id=${branch.code}`,
+  const now = new Date();
+
+  const staticEntries: MetadataRoute.Sitemap = [
+    {
+      url: `${base}/`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 1.0,
+    },
+    {
+      url: `${base}/doctors/`,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 0.9,
+    },
+    {
+      url: `${base}/diagnostic-tests/`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${base}/contact/`,
+      lastModified: now,
+      changeFrequency: "monthly",
       priority: 0.8,
-    })),
+    },
+    {
+      url: `${base}/about/`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
   ];
 
-  return routes.map((route) => ({
-    url: `${base}${route.path}`,
+  const [doctors, tests] = await Promise.all([
+    fetchPublishedIds("doctors"),
+    fetchPublishedIds("diagnostic_tests"),
+  ]);
+
+  const doctorEntries: MetadataRoute.Sitemap = doctors.map((doc) => ({
+    url: `${base}/doctors/profile/?id=${encodeURIComponent(doc.id)}`,
+    lastModified: doc.updated_at ? new Date(doc.updated_at) : now,
     changeFrequency: "weekly",
-    priority: route.priority,
+    priority: 0.8,
   }));
+
+  const testEntries: MetadataRoute.Sitemap = tests.map((test) => ({
+    url: `${base}/diagnostic-tests/detail/?id=${encodeURIComponent(test.id)}`,
+    lastModified: test.updated_at ? new Date(test.updated_at) : now,
+    changeFrequency: "monthly",
+    priority: 0.75,
+  }));
+
+  return [...staticEntries, ...doctorEntries, ...testEntries];
 }
