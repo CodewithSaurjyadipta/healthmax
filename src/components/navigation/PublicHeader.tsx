@@ -17,8 +17,8 @@ export function PublicHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-outline-variant bg-surface-lowest">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-4 px-4 md:px-6">
-        <BrandMark className="hidden sm:inline-flex shrink-0 whitespace-nowrap" />
-        <BrandMark compact className="inline-flex sm:hidden shrink-0 whitespace-nowrap" />
+        <BrandMark className="hidden lg:inline-flex shrink-0 whitespace-nowrap" />
+        <BrandMark compact className="inline-flex lg:hidden shrink-0 whitespace-nowrap" />
 
         <nav
           aria-label="Primary navigation"

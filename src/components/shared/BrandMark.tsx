@@ -16,7 +16,7 @@ export function BrandMark({
   className,
 }: BrandMarkProps) {
   const content = (
-    <span className={cn("inline-flex items-center gap-2.5", className)}>
+    <span className={cn("inline-flex items-center gap-2.5", !href && className)}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={
@@ -29,7 +29,7 @@ export function BrandMark({
         height={compact ? 208 : 439}
         className={cn(
           "w-auto shrink-0 object-contain",
-          compact ? "h-9 max-w-[165px]" : "h-10",
+          compact ? "h-9 max-w-[170px]" : "h-10",
         )}
       />
       {subtitle ? (
@@ -45,5 +45,11 @@ export function BrandMark({
     </span>
   );
 
-  return href ? <Link href={href}>{content}</Link> : content;
+  return href ? (
+    <Link href={href} className={cn("inline-flex items-center", className)}>
+      {content}
+    </Link>
+  ) : (
+    content
+  );
 }
