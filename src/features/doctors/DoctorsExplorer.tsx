@@ -124,26 +124,26 @@ export function DoctorsExplorer() {
               key={doctor.id}
               interactive
               padding="none"
-              className="flex flex-col sm:flex-row w-[44%] min-w-[168px] max-w-[230px] shrink-0 snap-start md:w-auto md:min-w-0 md:max-w-none gap-3 sm:gap-5 p-3 sm:p-5"
+              className="flex flex-col w-[44%] min-w-[168px] max-w-[230px] shrink-0 snap-start md:flex-row md:w-auto md:min-w-0 md:max-w-none gap-3 md:gap-5 p-3 md:p-5"
             >
               <DoctorAvatar
                 name={doctor.full_name}
                 photoPath={doctor.photo_path}
                 size="md"
-                className="aspect-square h-auto w-full sm:h-28 sm:w-28 text-[24px] sm:text-[26px]"
+                className="aspect-square h-auto w-full md:h-28 md:w-28 md:shrink-0 text-[24px] md:text-[26px]"
               />
-              <div className="flex flex-1 flex-col justify-between gap-2.5 sm:gap-3 min-w-0">
+              <div className="flex flex-1 flex-col justify-between gap-2.5 md:gap-3 min-w-0">
                 <div className="space-y-1 min-w-0">
                   {doctor.specialities?.name ? (
-                    <p className="font-label text-[11px] sm:text-[12px] font-medium text-secondary truncate">
+                    <p className="font-label text-[11px] md:text-[12px] font-medium text-secondary truncate">
                       {doctor.specialities.name}
                     </p>
                   ) : null}
-                  <h2 className="font-display text-[14px] sm:text-[20px] font-semibold text-primary-container leading-snug line-clamp-2">
+                  <h2 className="font-display text-[14px] md:text-[20px] font-semibold text-primary-container leading-snug line-clamp-2">
                     {doctor.full_name}
                   </h2>
                   {doctor.qualifications ? (
-                    <p className="text-[11px] sm:text-[13px] text-on-surface-variant line-clamp-2">
+                    <p className="text-[11px] md:text-[13px] text-on-surface-variant line-clamp-2">
                       {doctor.qualifications}
                       {doctor.experience_years !== null
                         ? ` · ${doctor.experience_years} yrs`
@@ -151,24 +151,24 @@ export function DoctorsExplorer() {
                     </p>
                   ) : null}
                   {Number(doctor.consultation_fee_inr) > 0 ? (
-                    <p className="font-mono text-[12px] sm:text-[13px] text-primary-container tabular-nums">
+                    <p className="font-mono text-[12px] md:text-[13px] text-primary-container tabular-nums">
                       Fee: {formatINR(Number(doctor.consultation_fee_inr))}
                     </p>
                   ) : null}
                 </div>
-                <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-1.5 sm:gap-3">
+                <div className="flex flex-col md:flex-row md:flex-wrap items-stretch md:items-center gap-1.5 md:gap-3">
                   <ButtonLink
                     href={`/doctors/profile/?id=${doctor.id}`}
                     variant="outline"
                     size="sm"
-                    className="text-[11.5px] sm:text-[13px] px-2 sm:px-3"
+                    className="text-[11.5px] md:text-[13px] px-2 md:px-3"
                   >
                     View Profile
                   </ButtonLink>
                   <ButtonLink
                     href={`/book/doctor/?doctorId=${doctor.id}`}
                     size="sm"
-                    className="text-[11.5px] sm:text-[13px] px-2 sm:px-3"
+                    className="text-[11.5px] md:text-[13px] px-2 md:px-3"
                   >
                     Book
                   </ButtonLink>
