@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnostic Test Booking — Health Max Diagnostic Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E4F',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00152A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A43',
+        'light-on-primary-container': '#D1E4FF',
+        'light-secondary': '#0D6969',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A3F0EF',
+        'light-on-secondary-container': '#003737',
+        'light-tertiary': '#201100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3B2400',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1B1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FAF9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F5',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E4',
+        'light-on-surface': '#1B1C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#2F3032',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C9E8',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#19324B',
+        'dark-primary-container': '#102A43',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#87D3D3',
+        'dark-on-secondary': '#003737',
+        'dark-secondary-container': '#006262',
+        'dark-on-secondary-container': '#B1FEFE',
+        'dark-tertiary': '#E8C08C',
+        'dark-on-tertiary': '#442B04',
+        'dark-tertiary-container': '#3B2400',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E4',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1C1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E4',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E4',
+        'dark-inverse-on-surface': '#2F3032',
+        'dark-inverse-primary': '#49607C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Focused Task Flow Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-lg h-[72px] flex items-center justify-between gap-gutter-md">
+      <a href="../diagnostic-tests/DiagnosticTests.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Back to Tests</span>
+      </a>
+      <span class="font-headline text-title-md text-light-primary text-center" data-design-text-token="title-md">Health Max Diagnostic Centre · Diagnostic Test Booking</span>
+      <a href="tel:+918041207800" class="hidden sm:inline-flex font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">Help: +91 80 4120 7800</a>
+    </div>
+  </header>
+
+  <main class="flex-1 py-section">
+    <div class="max-w-3xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- 5-Step Progress Indicator -->
+      <nav aria-label="Diagnostic booking progress" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+        <ol class="grid grid-cols-5 gap-gutter-sm text-center">
+          <li id="prog-1" class="flex flex-col items-center gap-gutter-xs border-b-2 border-light-primary pb-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Step 1</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Test</span>
+          </li>
+          <li id="prog-2" class="flex flex-col items-center gap-gutter-xs border-b-2 border-transparent pb-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Step 2</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Date</span>
+          </li>
+          <li id="prog-3" class="flex flex-col items-center gap-gutter-xs border-b-2 border-transparent pb-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Step 3</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Slot</span>
+          </li>
+          <li id="prog-4" class="flex flex-col items-center gap-gutter-xs border-b-2 border-transparent pb-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Step 4</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Patient</span>
+          </li>
+          <li id="prog-5" class="flex flex-col items-center gap-gutter-xs border-b-2 border-transparent pb-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Step 5</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Confirm</span>
+          </li>
+        </ol>
+      </nav>
+
+      <!-- Step 1: Select Diagnostic Test or Health Package -->
+      <section id="step-1" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Select a Diagnostic Test or Package</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Choose your pathology test or preventive checkup and preferred sample collection method.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="border border-light-primary bg-light-surface-container-low rounded-md p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+            <input type="radio" name="diag_service" value="Complete Blood Count (CBC)" checked class="text-light-primary focus:ring-light-primary shrink-0">
+            <div>
+              <span class="font-title text-title-md text-light-primary block" data-design-text-token="title-md">Complete Blood Count (CBC)</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">EDTA Blood · No fasting required</span>
+            </div>
+          </label>
+          <label class="border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm cursor-pointer hover:border-light-secondary">
+            <input type="radio" name="diag_service" value="Thyroid Profile (T3, T4, TSH)" class="text-light-primary focus:ring-light-primary shrink-0">
+            <div>
+              <span class="font-title text-title-md text-light-primary block" data-design-text-token="title-md">Thyroid Profile (T3, T4, TSH)</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Serum · Morning sample preferred</span>
+            </div>
+          </label>
+          <label class="border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm cursor-pointer hover:border-light-secondary">
+            <input type="radio" name="diag_service" value="Lipid Profile" class="text-light-primary focus:ring-light-primary shrink-0">
+            <div>
+              <span class="font-title text-title-md text-light-primary block" data-design-text-token="title-md">Lipid Profile</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Serum · 10–12 hr fasting required</span>
+            </div>
+          </label>
+          <label class="border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm cursor-pointer hover:border-light-secondary">
+            <input type="radio" name="diag_service" value="Essential Health Checkup (Placeholder)" class="text-light-primary focus:ring-light-primary shrink-0">
+            <div>
+              <span class="font-title text-title-md text-light-primary block" data-design-text-token="title-md">Essential Health Checkup</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Preventive Package · 10–12 hr fasting</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sample collection mode</span>
+            <select id="collection-mode" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+              <option value="Walk-in Centre Visit">Walk-in Centre Visit</option>
+              <option value="Home Sample Collection">Home Sample Collection</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred branch</span>
+            <select id="booking-branch" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+              <option value="Indiranagar Main Centre, Bengaluru">Indiranagar Main Centre, Bengaluru</option>
+              <option value="Jayanagar 4th Block, Bengaluru">Jayanagar 4th Block, Bengaluru</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+          <a href="../doctor-booking/DoctorBooking.html" class="font-label text-label-md text-light-secondary hover:text-light-primary" data-design-text-token="label-md">Need a doctor consultation instead?</a>
+          <button type="button" onclick="goStep(2)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">Continue to Date</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Step 2: Choose Date -->
+      <section id="step-2" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Choose Sample Collection Date</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Select a date for your laboratory visit or home sample pickup.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+          <button type="button" onclick="pickDate(&#39;Mon, 29 Dec 2026&#39;, this)" class="b-date p-gutter-md rounded border border-light-primary bg-light-surface-container-low text-left">
+            <span class="font-label text-label-md text-light-primary block">Mon</span>
+            <span class="font-title text-title-md text-light-primary">29 Dec</span>
+          </button>
+          <button type="button" onclick="pickDate(&#39;Tue, 30 Dec 2026&#39;, this)" class="b-date p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <span class="font-label text-label-md text-light-on-surface-variant block">Tue</span>
+            <span class="font-title text-title-md text-light-primary">30 Dec</span>
+          </button>
+          <button type="button" onclick="pickDate(&#39;Wed, 31 Dec 2026&#39;, this)" class="b-date p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <span class="font-label text-label-md text-light-on-surface-variant block">Wed</span>
+            <span class="font-title text-title-md text-light-primary">31 Dec</span>
+          </button>
+          <button type="button" onclick="pickDate(&#39;Thu, 01 Jan 2027&#39;, this)" class="b-date p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <span class="font-label text-label-md text-light-on-surface-variant block">Thu</span>
+            <span class="font-title text-title-md text-light-primary">01 Jan</span>
+          </button>
+        </div>
+        <div class="flex justify-between">
+          <button type="button" onclick="goStep(1)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+          <button type="button" onclick="goStep(3)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary font-label text-label-lg">Continue to Time Slot</button>
+        </div>
+      </section>
+
+      <!-- Step 3: Choose Time Slot -->
+      <section id="step-3" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Choose Sample Collection Slot</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Early morning slots (6:30 AM – 9:30 AM) are recommended for fasting blood tests.</p>
+        </div>
+        <div class="grid grid-cols-3 sm:grid-cols-4 gap-gutter-md">
+          <button type="button" onclick="pickTime(&#39;07:00 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-primary bg-light-surface-container-low font-mono text-mono-sm text-light-primary tabular-nums">07:00 AM</button>
+          <button type="button" onclick="pickTime(&#39;07:30 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums">07:30 AM</button>
+          <button type="button" onclick="pickTime(&#39;08:00 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums">08:00 AM</button>
+          <button type="button" onclick="pickTime(&#39;08:30 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums">08:30 AM</button>
+          <button type="button" onclick="pickTime(&#39;09:30 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums">09:30 AM</button>
+          <button type="button" onclick="pickTime(&#39;11:00 AM&#39;, this)" class="b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums">11:00 AM</button>
+        </div>
+        <div class="flex justify-between">
+          <button type="button" onclick="goStep(2)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+          <button type="button" onclick="goStep(4)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary font-label text-label-lg">Continue to Patient Details</button>
+        </div>
+      </section>
+
+      <!-- Step 4: Patient Details -->
+      <section id="step-4" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Patient Details</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Enter details exactly as they should appear on the diagnostic lab report.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full name *</span>
+            <input id="p-name" type="text" required placeholder="e.g. Rajeshwari Iyer" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Age (years) *</span>
+            <input id="p-age" type="number" min="0" max="120" required placeholder="e.g. 54" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Gender *</span>
+            <select id="p-gender" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone number *</span>
+            <input id="p-phone" type="tel" inputmode="numeric" required placeholder="+91 98765 43210" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email for digital report (optional)</span>
+            <input id="p-email" type="email" placeholder="patient@example.com" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+        </div>
+        <p id="step4-error" hidden role="alert" class="font-body text-body-sm text-light-error">Please enter the patient&#39;s full name, age, and phone number to continue.</p>
+        <div class="flex justify-between">
+          <button type="button" onclick="goStep(3)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+          <button type="button" onclick="validateStep4()" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary font-label text-label-lg">Review Test Booking</button>
+        </div>
+      </section>
+
+      <!-- Step 5: Review & Confirm -->
+      <section id="step-5" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Review &amp; Confirm Diagnostic Booking</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Verify your test, collection mode, and patient details before confirming.</p>
+        </div>
+        <dl class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+          <div class="py-gutter-sm flex justify-between gap-gutter-md"><dt class="text-body-sm text-light-on-surface-variant">Diagnostic Test</dt><dd id="rev-service" class="text-body-md text-light-primary font-medium text-right"></dd></div>
+          <div class="py-gutter-sm flex justify-between gap-gutter-md"><dt class="text-body-sm text-light-on-surface-variant">Collection &amp; Branch</dt><dd id="rev-branch" class="text-body-md text-light-primary text-right"></dd></div>
+          <div class="py-gutter-sm flex justify-between gap-gutter-md"><dt class="text-body-sm text-light-on-surface-variant">Date &amp; Slot</dt><dd id="rev-datetime" class="font-mono text-mono-sm text-light-primary tabular-nums text-right"></dd></div>
+          <div class="py-gutter-sm flex justify-between gap-gutter-md"><dt class="text-body-sm text-light-on-surface-variant">Patient</dt><dd id="rev-patient" class="text-body-md text-light-primary text-right"></dd></div>
+          <div class="py-gutter-sm flex justify-between gap-gutter-md"><dt class="text-body-sm text-light-on-surface-variant">Phone</dt><dd id="rev-phone" class="font-mono text-mono-sm text-light-primary tabular-nums text-right"></dd></div>
+        </dl>
+        <div class="flex justify-between">
+          <button type="button" onclick="goStep(4)" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+          <button type="button" onclick="confirmBooking()" class="px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary-container font-label text-label-lg">Confirm Diagnostic Booking</button>
+        </div>
+      </section>
+
+      <!-- Confirmation Screen -->
+      <section id="step-confirmed" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm text-success">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+          <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Diagnostic Test Booking Confirmed</h1>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Your sample collection slot has been recorded. Please quote the reference number below at the laboratory desk or to the phlebotomist.
+        </p>
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Lab Reference Number (Placeholder)</span>
+          <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">AD-LAB-2026-8419</span>
+        </div>
+        <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Helpline: +91 80 4120 7800</span>
+          <a href="../home-desktop/Homepage.html" class="px-gutter-lg py-gutter-sm min-h-[44px] inline-flex items-center rounded bg-light-primary text-light-on-primary font-label text-label-lg">Return to Home</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    let chosenDate = 'Mon, 29 Dec 2026';
+    let chosenTime = '07:00 AM';
+
+    function goStep(n) {
+      for (let i = 1; i <= 5; i++) {
+        document.getElementById('step-' + i).hidden = (i !== n);
+        const p = document.getElementById('prog-' + i);
+        p.className = (i === n)
+          ? 'flex flex-col items-center gap-gutter-xs border-b-2 border-light-primary pb-gutter-xs'
+          : 'flex flex-col items-center gap-gutter-xs border-b-2 border-transparent pb-gutter-xs';
+      }
+      document.getElementById('step-confirmed').hidden = true;
+    }
+
+    function pickDate(d, btn) {
+      chosenDate = d;
+      document.querySelectorAll('.b-date').forEach(b => b.className = 'b-date p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-left');
+      btn.className = 'b-date p-gutter-md rounded border border-light-primary bg-light-surface-container-low text-left';
+    }
+
+    function pickTime(t, btn) {
+      chosenTime = t;
+      document.querySelectorAll('.b-time').forEach(b => b.className = 'b-time py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums');
+      btn.className = 'b-time py-gutter-sm px-gutter-md rounded border border-light-primary bg-light-surface-container-low font-mono text-mono-sm text-light-primary tabular-nums';
+    }
+
+    function validateStep4() {
+      const name = document.getElementById('p-name').value.trim();
+      const age = document.getElementById('p-age').value.trim();
+      const phone = document.getElementById('p-phone').value.trim();
+      const err = document.getElementById('step4-error');
+      if (!name || !age || !phone) {
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
+      const service = document.querySelector('input[name="diag_service"]:checked').value;
+      const mode = document.getElementById('collection-mode').value;
+      const branch = document.getElementById('booking-branch').value;
+      const gender = document.getElementById('p-gender').value;
+      document.getElementById('rev-service').textContent = service;
+      document.getElementById('rev-branch').textContent = mode + ' · ' + branch;
+      document.getElementById('rev-datetime').textContent = chosenDate + ' · ' + chosenTime;
+      document.getElementById('rev-patient').textContent = name + ' (' + age + ' yrs, ' + gender + ')';
+      document.getElementById('rev-phone').textContent = phone;
+      goStep(5);
+    }
+
+    function confirmBooking() {
+      for (let i = 1; i <= 5; i++) document.getElementById('step-' + i).hidden = true;
+      document.getElementById('step-confirmed').hidden = false;
+    }
+  </script>
+
+
+</body></html>

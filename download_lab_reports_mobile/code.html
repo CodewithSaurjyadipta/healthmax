@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Lab Reports (Mobile) — Health Max Diagnostic Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E4F',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00152A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A43',
+        'light-on-primary-container': '#D1E4FF',
+        'light-secondary': '#0D6969',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A3F0EF',
+        'light-on-secondary-container': '#003737',
+        'light-tertiary': '#201100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3B2400',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1B1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FAF9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F5',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E4',
+        'light-on-surface': '#1B1C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#2F3032',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C9E8',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#19324B',
+        'dark-primary-container': '#102A43',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#87D3D3',
+        'dark-on-secondary': '#003737',
+        'dark-secondary-container': '#006262',
+        'dark-on-secondary-container': '#B1FEFE',
+        'dark-tertiary': '#E8C08C',
+        'dark-on-tertiary': '#442B04',
+        'dark-tertiary-container': '#3B2400',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E4',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1C1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E4',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E4',
+        'dark-inverse-on-surface': '#2F3032',
+        'dark-inverse-primary': '#49607C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Sticky Mobile Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md h-[64px] flex items-center justify-between gap-gutter-sm">
+    <a href="../home-mobile/HomepageMobile.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary min-h-[44px] shrink-0">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      <span data-design-text-token="label-md">Back</span>
+    </a>
+    <span class="font-headline text-title-md text-light-primary truncate" data-design-text-token="title-md">Download Lab Reports</span>
+    <a href="tel:+918041207800" aria-label="Call Health Max Helpline" class="inline-flex items-center justify-center w-[44px] h-[44px] text-light-primary hover:text-light-secondary shrink-0">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+    </a>
+  </header>
+
+  <main class="flex-1 flex flex-col">
+    <!-- Page Header -->
+    <section class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-gutter-lg">
+      <div class="max-w-xl mx-auto flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Patient Records</span>
+        <h1 class="font-headline text-headline-md text-light-primary text-balance" data-design-text-token="headline-md">
+          Download Lab Reports
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Access verified pathology and diagnostic reports online using your registered mobile number or Lab ID.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Lookup & Reports Workspace -->
+    <section class="px-gutter-md py-gutter-lg">
+      <div class="max-w-xl mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Report Lookup Card -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Find Your Reports</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Enter the details printed on your sample collection receipt.
+            </p>
+          </div>
+
+          <!-- Lookup Method Tabs -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Report lookup method" class="flex border-b border-light-outline-variant gap-gutter-lg">
+              <button type="button" role="tab" id="tab-mobile" aria-selected="true" aria-controls="panel-mobile" onclick="switchLookupTab(&#39;mobile&#39;)" class="pb-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">By Mobile Number</span>
+              </button>
+              <button type="button" role="tab" id="tab-lab-id" aria-selected="false" aria-controls="panel-lab-id" onclick="switchLookupTab(&#39;lab-id&#39;)" class="pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">By Lab ID</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: By Lab ID -->
+            <form id="panel-lab-id" role="tabpanel" aria-labelledby="tab-lab-id" hidden onsubmit="handleLookup(event, &#39;lab-id&#39;)" class="pt-gutter-md flex flex-col gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Lab ID / Sample Number</span>
+                <input id="input-lab-id" type="text" value="HM-2026-4812" placeholder="e.g. HM-2026-4812" required class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Printed at the top right of your billing receipt</span>
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Registered Mobile (Last 4 Digits)</span>
+                <input id="input-last4" type="text" inputmode="numeric" maxlength="4" value="4321" placeholder="e.g. 4321" required class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">View Lab Reports</span>
+              </button>
+            </form>
+
+            <!-- Panel 2: By Mobile Number -->
+            <form id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" onsubmit="handleLookup(event, &#39;mobile&#39;)" class="pt-gutter-md flex flex-col gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Registered Mobile Number</span>
+                <input id="input-mobile" type="tel" inputmode="numeric" placeholder="+91 98765 43210" required class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Enter the mobile number provided at sample registration</span>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">View Lab Reports</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Turnaround & Assistance Note -->
+          <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-light-primary">
+              <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">info</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Report Release &amp; Printed Copies</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Reports are released once reviewed by our pathology team. Routine blood panels are typically ready the same evening; printed copies can also be collected at the front desk.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Institutional Mobile Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md py-gutter-lg mt-auto">
+    <div class="max-w-xl mx-auto flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Health Max Diagnostic Centre</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          142, 100 Feet Road, Indiranagar, Bengaluru 560038 (Address Placeholder)
+        </p>
+        <p class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">Mon–Sat: 6:30 AM – 8:30 PM · Sun: 7:00 AM – 2:00 PM</p>
+        <p class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+91 80 4120 7800 · care@healthmaxdiagnostics.example</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-lg border-t border-light-outline-variant pt-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-primary mb-gutter-xs" data-design-text-token="label-md">Navigation</span>
+          <a href="../home-mobile/HomepageMobile.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home</a>
+          <a href="../about-us/AboutUs.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">About Us</a>
+          <a href="../doctors-listing-mobile/DoctorsListingMobile.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Doctors</a>
+          <a href="../contact/ContactUs.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Contact</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-primary mb-gutter-xs" data-design-text-token="label-md">Services</span>
+          <a href="../diagnostic-tests/DiagnosticTests.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Diagnostic Tests</a>
+          <a href="../home-mobile/HomepageMobile.html#health-packages-mobile" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Health Packages</a>
+          <a href="../diagnostic-booking-mobile/DiagnosticBookingMobile.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home Collection</a>
+          <a href="#" class="font-body text-body-sm text-light-primary font-medium" data-design-text-token="body-sm">Download Lab Reports</a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="#" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Privacy Policy</a>
+          <a href="#" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Terms of Service</a>
+          <a href="../admin-login/AdminLogin.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Admin Desk</a>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">LinkedIn</a>
+          <a href="#" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function switchLookupTab(mode) {
+      var labTab = document.getElementById('tab-lab-id');
+      var mobTab = document.getElementById('tab-mobile');
+      var labPanel = document.getElementById('panel-lab-id');
+      var mobPanel = document.getElementById('panel-mobile');
+
+      if (mode === 'lab-id') {
+        labTab.setAttribute('aria-selected', 'true');
+        mobTab.setAttribute('aria-selected', 'false');
+        labTab.className = 'pb-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary';
+        mobTab.className = 'pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary';
+        labPanel.hidden = false;
+        mobPanel.hidden = true;
+      } else {
+        labTab.setAttribute('aria-selected', 'false');
+        mobTab.setAttribute('aria-selected', 'true');
+        mobTab.className = 'pb-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary';
+        labTab.className = 'pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary';
+        labPanel.hidden = true;
+        mobPanel.hidden = false;
+      }
+    }
+
+    function handleLookup(event, mode) {
+      event.preventDefault();
+      var target = '../lab-reports-results-mobile/LabReportsResultsMobile.html';
+      if (mode === 'lab-id') {
+        var labId = encodeURIComponent(document.getElementById('input-lab-id').value.trim() || 'HM-2026-4812');
+        window.location.href = target + '?labId=' + labId;
+      } else {
+        window.location.href = target;
+      }
+    }
+
+    function showFeedback(message) {
+      var banner = document.getElementById('feedback-banner');
+      var text = document.getElementById('feedback-text');
+      text.textContent = message;
+      banner.hidden = false;
+    }
+  </script>
+
+
+</body></html>

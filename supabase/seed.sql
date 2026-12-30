@@ -1,0 +1,6 @@
+-- =============================================================================
+-- HEALTH MAX — Seed File (Intentionally Empty)
+-- =============================================================================
+-- POLICY: No synthetic/demo seeding data ever — only real verified data.
+-- Add real records through the authorized Admin portal or verified SQL imports.
+-- =============================================================================

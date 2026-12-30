@@ -1,0 +1,21 @@
+export interface JsonLdProps {
+  data: Record<string, unknown> | null;
+}
+
+/**
+ * Safely renders Schema.org JSON-LD inside static HTML.
+ * Escapes "<" to prevent script tag breakout.
+ */
+export function JsonLd({ data }: JsonLdProps) {
+  if (!data) {
+    return null;
+  }
+
+  const json = JSON.stringify(data).replace(/</g, "\\u003c");
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: json }}
+    />
+  );
+}

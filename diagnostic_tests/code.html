@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnostic Tests — Health Max Diagnostic Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E4F',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00152A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A43',
+        'light-on-primary-container': '#D1E4FF',
+        'light-secondary': '#0D6969',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A3F0EF',
+        'light-on-secondary-container': '#003737',
+        'light-tertiary': '#201100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3B2400',
+        'light-on-tertiary-container': '#FFDDB4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1B1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FAF9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F5',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E4',
+        'light-on-surface': '#1B1C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#2F3032',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C9E8',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#19324B',
+        'dark-primary-container': '#102A43',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#87D3D3',
+        'dark-on-secondary': '#003737',
+        'dark-secondary-container': '#006262',
+        'dark-on-secondary-container': '#B1FEFE',
+        'dark-tertiary': '#E8C08C',
+        'dark-on-tertiary': '#442B04',
+        'dark-tertiary-container': '#3B2400',
+        'dark-on-tertiary-container': '#FFDDB4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E4',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1C1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E4',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E4',
+        'dark-inverse-on-surface': '#2F3032',
+        'dark-inverse-primary': '#49607C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Header (Verbatim Shell) -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-lg h-[72px] flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+      <a href="../home-desktop/Homepage.html" class="flex items-center gap-gutter-sm min-w-0">
+        <svg class="shrink-0" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="4" fill="#00152A"></rect>
+          <path d="M14 7V21M7 14H21" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"></path>
+          <rect x="19" y="19" width="4" height="4" fill="#0D6969"></rect>
+        </svg>
+        <span class="font-headline text-title-md text-light-primary tracking-tight" data-design-text-token="title-md">Health Max Diagnostic Centre</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg shrink-0">
+        <a href="../home-desktop/Homepage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Home</a>
+        <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">About Us</a>
+        <a href="#" class="font-label text-label-lg text-light-primary border-b-2 border-light-secondary py-1" data-design-text-token="label-lg">Diagnostic Tests</a>
+        <a href="../home-desktop/Homepage.html#health-packages" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Health Packages</a>
+        <a href="../doctors-listing/DoctorsListing.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Doctors</a>
+        <a href="../contact/ContactUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Contact</a>
+      </nav>
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <a href="tel:+918041207800" class="hidden md:inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-light-primary tabular-nums">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+          <span data-design-text-token="mono-sm">+91 80 4120 7800</span>
+        </a>
+        <a href="../diagnostic-booking/DiagnosticBooking.html" class="inline-flex items-center justify-center px-gutter-sm sm:px-gutter-md py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+          <span data-design-text-token="label-lg">Book an Appointment</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-section">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Page Title -->
+      <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-lg">
+        <h1 class="font-headline text-display-lg text-light-primary" data-design-text-token="display-lg">Diagnostic Tests</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+          Browse laboratory investigations by category, review sample requirements and fasting instructions, and book a centre visit or home collection.
+        </p>
+      </div>
+
+      <!-- Search, Filters & Sorting -->
+      <div class="flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <label class="md:col-span-8 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Search by test name</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+              <input id="test-search" type="search" oninput="filterTests()" placeholder="Search CBC, Thyroid, Lipid, Liver, Glucose..." class="w-full min-h-[44px] pl-10 pr-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+          <label class="md:col-span-4 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sort tests</span>
+            <select id="test-sort" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="popular">Most Commonly Requested</option>
+              <option value="az">Alphabetical (A–Z)</option>
+              <option value="fasting">No Fasting First</option>
+            </select>
+          </label>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Test categories">
+          <button type="button" onclick="setCategory(&#39;all&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">All Tests</button>
+          <button type="button" onclick="setCategory(&#39;blood&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Blood Tests</button>
+          <button type="button" onclick="setCategory(&#39;thyroid&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Thyroid</button>
+          <button type="button" onclick="setCategory(&#39;diabetes&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Diabetes</button>
+          <button type="button" onclick="setCategory(&#39;cardiac&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Cardiac</button>
+          <button type="button" onclick="setCategory(&#39;liver&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Liver</button>
+          <button type="button" onclick="setCategory(&#39;kidney&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Kidney</button>
+          <button type="button" onclick="setCategory(&#39;fullbody&#39;, this)" class="cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">Full Body Checkups</button>
+        </div>
+      </div>
+
+      <!-- Test Listing Table/Rows -->
+      <div id="test-list" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md divide-y divide-light-outline-variant">
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="blood" data-name="complete blood count cbc">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Complete Blood Count (CBC)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Evaluates red blood cells, white blood cells, haemoglobin, and platelets for general health screening.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Whole Blood (EDTA)</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Prep: No fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="thyroid" data-name="thyroid profile t3 t4 tsh">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Thyroid Profile (Total T3, T4, TSH)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Measures thyroid hormone levels and TSH to evaluate thyroid gland activity.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Serum</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Prep: No fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="cardiac" data-name="lipid profile cholesterol">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Lipid Profile</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Assesses total cholesterol, HDL, LDL, VLDL, and triglycerides for cardiovascular risk screening.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Serum</span>
+              <span class="font-label text-label-md text-warning" data-design-text-token="label-md">Prep: 10–12 hours fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="liver" data-name="liver function test lft">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Liver Function Test (LFT)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Measures liver enzymes (SGOT, SGPT), bilirubin, alkaline phosphatase, and serum proteins.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Serum</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Prep: No fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="kidney" data-name="kidney function test kft renal">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Kidney Function Test (KFT)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Evaluates serum creatinine, urea, uric acid, and electrolytes to monitor renal filtration.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Serum</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Prep: No fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+
+        <article class="test-row p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md" data-cat="diabetes" data-name="hba1c blood glucose diabetes">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">HbA1c &amp; Fasting Blood Glucose</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Combines 3-month average blood glucose (HbA1c) with fasting plasma glucose measurement.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Sample: Whole Blood &amp; Fluoride Plasma</span>
+              <span class="font-label text-label-md text-warning" data-design-text-token="label-md">Prep: 8–10 hours fasting required</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="../test-details/DiagnosticTestDetails.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md" data-design-text-token="label-md">View Details</a>
+            <a href="../diagnostic-booking/DiagnosticBooking.html" class="px-gutter-md py-gutter-sm min-h-[40px] inline-flex items-center rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md" data-design-text-token="label-md">Book Test</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg flex flex-col md:flex-row justify-between gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Health Max Diagnostic Centre · 142, 100 Feet Road, Indiranagar, Bengaluru 560038</p>
+      <p class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+91 80 4120 7800 · care@healthmaxdiagnostics.example</p>
+    </div>
+  </footer>
+
+  <script>
+    let activeCategory = 'all';
+    function setCategory(cat, btn) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.className = 'cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md';
+      });
+      btn.className = 'cat-btn px-gutter-md py-gutter-xs min-h-[36px] rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md';
+      filterTests();
+    }
+    function filterTests() {
+      const q = document.getElementById('test-search').value.toLowerCase().trim();
+      document.querySelectorAll('.test-row').forEach(row => {
+        const matchCat = activeCategory === 'all' || row.dataset.cat === activeCategory;
+        const matchText = !q || row.dataset.name.includes(q);
+        row.hidden = !(matchCat && matchText);
+      });
+    }
+  </script>
+
+
+</body></html>
