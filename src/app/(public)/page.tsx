@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/shared/JsonLd";
 import { WhatsAppBookingButton } from "@/components/shared/WhatsAppBookingButton";
 import { ButtonLink } from "@/components/ui/Button";
 import { HomeDynamicSections } from "@/features/home/HomeDynamicSections";
+import { HomeLatestBlogs } from "@/features/home/HomeLatestBlogs";
 import { QuickBookingBar } from "@/features/home/QuickBookingBar";
 import { BUSINESS_CONFIG } from "@/lib/config/business";
 import { createPageMetadata } from "@/lib/seo/metadata";
@@ -75,8 +76,7 @@ export default function HomePage() {
               Clinical diagnostics and specialist consultations you can trust.
             </h1>
             <p className="text-[16px] md:text-[17px] leading-relaxed text-on-surface-variant max-w-lg">
-              Schedule pathology tests, preventive health checkups, or in-clinic
-              physician visits with clear preparation guidance and timely
+              Schedule pathology tests, in-clinic physician visits with clear preparation guidance and timely
               reporting.
             </p>
             <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 pt-1">
@@ -154,6 +154,7 @@ export default function HomePage() {
       <div className="mx-auto max-w-[1280px] px-4 md:px-6 py-10 md:py-14 space-y-14 md:space-y-16">
         <QuickBookingBar />
         <HomeDynamicSections />
+        <HomeLatestBlogs />
 
         <section className="space-y-6 border-t border-outline-variant pt-14">
           <h2 className="font-display text-[24px] md:text-[30px] font-semibold tracking-[-0.02em] text-primary-container">

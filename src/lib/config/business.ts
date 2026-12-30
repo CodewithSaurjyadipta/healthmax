@@ -167,4 +167,5 @@ export const PUBLIC_NAV_LINKS = [
   { label: "About Us", href: "/about/" },
   { label: "Diagnostic Tests", href: "/diagnostic-tests/" },
   { label: "Doctors", href: "/doctors/" },
+  { label: "Blogs", href: "/blogs/" },
 ] as const;

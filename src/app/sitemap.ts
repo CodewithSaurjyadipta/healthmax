@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getCanonicalBaseUrl } from "@/lib/config/business";
+import { BLOG_POSTS } from "@/lib/data/blogs";
 
 export const dynamic = "force-static";
 
@@ -64,7 +65,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${base}/blogs/`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
   ];
+
+  const blogEntries: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
+    url: `${base}/blogs/post/?id=${encodeURIComponent(post.slug)}`,
+    lastModified: new Date(`${post.publishedAt}T00:00:00Z`),
+    changeFrequency: "monthly",
+    priority: 0.75,
+  }));
 
   const [doctors, tests] = await Promise.all([
     fetchPublishedIds("doctors"),
@@ -85,5 +99,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  return [...staticEntries, ...doctorEntries, ...testEntries];
+  return [...staticEntries, ...blogEntries, ...doctorEntries, ...testEntries];
 }

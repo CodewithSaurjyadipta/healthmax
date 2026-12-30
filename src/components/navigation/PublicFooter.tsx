@@ -56,6 +56,11 @@ export function PublicFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/blogs/" className="hover:text-primary-container">
+                  Blogs
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-primary-container">
                   Contact &amp; Map
                 </Link>
