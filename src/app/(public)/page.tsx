@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Download, Mail, Phone } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
 import { JsonLd } from "@/components/shared/JsonLd";
-import { WhatsAppBookingButton } from "@/components/shared/WhatsAppBookingButton";
 import { ButtonLink } from "@/components/ui/Button";
+import { HeroPosterCarousel } from "@/features/home/HeroPosterCarousel";
 import { HomeDynamicSections } from "@/features/home/HomeDynamicSections";
 import { HomeLatestBlogs } from "@/features/home/HomeLatestBlogs";
 import { QuickBookingBar } from "@/features/home/QuickBookingBar";
@@ -68,53 +68,8 @@ export default function HomePage() {
       <JsonLd data={buildOrganizationJsonLd()} />
       <JsonLd data={buildLocalBusinessJsonLd()} />
 
-      {/* Full-width White Hero Section matching Stitch */}
-      <section className="bg-surface-lowest border-b border-outline-variant">
-        <div className="mx-auto max-w-[1280px] px-4 md:px-6 pt-8 md:pt-12 pb-0 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end">
-          <div className="lg:col-span-7 space-y-5 pb-8 md:pb-12">
-            <h1 className="font-display text-[32px] md:text-[46px] font-semibold leading-[1.12] tracking-[-0.025em] text-primary-container max-w-xl">
-              Clinical diagnostics and specialist consultations you can trust.
-            </h1>
-            <p className="text-[16px] md:text-[17px] leading-relaxed text-on-surface-variant max-w-lg">
-              Schedule pathology tests, in-clinic physician visits with clear preparation guidance and timely
-              reporting.
-            </p>
-            <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 pt-1">
-              <WhatsAppBookingButton
-                message="Hello HEALTH MAX, I would like to book a diagnostic test. Please share pricing and available timing."
-                label="Book Test on WhatsApp"
-                size="md"
-                className="h-11 px-5"
-              />
-              <ButtonLink href="/doctors/" variant="outline" size="md" className="h-11 px-5 whitespace-nowrap">
-                Find a Doctor
-              </ButtonLink>
-              <ButtonLink href="/reports/" variant="secondary" size="md" className="h-11 px-5 whitespace-nowrap">
-                <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
-                Download Lab Reports
-              </ButtonLink>
-            </div>
-            <div className="border-t border-outline-variant/80 pt-4 max-w-xl space-y-1">
-              <p className="text-[13px] text-on-surface-variant">
-                Walk-in centre visits and trained home sample collection
-                available Monday through Sunday.
-              </p>
-              <p className="text-[12.5px] font-medium text-primary-container">
-                {BUSINESS_CONFIG.homeCollectionCharges.summary}
-              </p>
-            </div>
-          </div>
-
-          <div className="lg:col-span-5 flex items-end justify-center lg:justify-end">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/hero-doctors.jpg"
-              alt="Medical specialists and physicians at Health Max Diagnostic Centre"
-              className="block w-full max-w-[500px] h-auto object-contain mix-blend-multiply"
-            />
-          </div>
-        </div>
-      </section>
+      {/* Full-width Responsive Side-Scrolling Hero Poster Carousel */}
+      <HeroPosterCarousel />
 
       {/* Full-width Deep Navy Contact & Helpline Strip matching Stitch */}
       <section className="bg-primary-container text-on-primary">
