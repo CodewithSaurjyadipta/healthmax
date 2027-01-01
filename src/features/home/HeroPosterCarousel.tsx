@@ -113,11 +113,10 @@ export const HERO_POSTERS: readonly HeroPosterSlide[] = [
   },
 ];
 
-const AUTO_ADVANCE_MS = 6000;
+const AUTO_ADVANCE_MS = 4500;
 
 export function HeroPosterCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
   const touchStartX = useRef<number | null>(null);
   const count = HERO_POSTERS.length;
 
@@ -132,12 +131,11 @@ export function HeroPosterCarousel() {
   const goPrev = useCallback(() => goTo(activeIndex - 1), [activeIndex, goTo]);
 
   useEffect(() => {
-    if (isPaused) return;
-    const timer = window.setInterval(() => {
+    const timer = window.setTimeout(() => {
       setActiveIndex((prev) => (prev + 1) % count);
     }, AUTO_ADVANCE_MS);
-    return () => window.clearInterval(timer);
-  }, [isPaused, count]);
+    return () => window.clearTimeout(timer);
+  }, [activeIndex, count]);
 
   const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
     touchStartX.current = e.touches[0]?.clientX ?? null;
@@ -158,14 +156,12 @@ export function HeroPosterCarousel() {
     <section
       aria-label="Featured health and diagnostic posters"
       className="relative w-full overflow-hidden bg-[#061A36] border-b border-outline-variant"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
       {/* Horizontal sliding track */}
       <div
-        className="flex transition-transform duration-500 ease-out will-change-transform"
+        className="flex transition-transform duration-700 ease-in-out will-change-transform"
         style={{ transform: `translate3d(-${activeIndex * 100}%, 0, 0)` }}
       >
         {HERO_POSTERS.map((slide, idx) => (
