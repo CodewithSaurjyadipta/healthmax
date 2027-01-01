@@ -192,10 +192,6 @@ export function HeroPosterCarousel() {
             {/* Content Overlay */}
             <div className="relative z-10 mx-auto flex h-full max-w-[1280px] flex-col justify-end sm:justify-center px-5 pb-12 pt-8 sm:px-8 lg:px-10">
               <div className="max-w-xl space-y-3 sm:space-y-4">
-                <p className="inline-flex items-center rounded-[4px] border border-white/25 bg-white/10 backdrop-blur-xs px-2.5 py-1 font-label text-[10.5px] sm:text-[11.5px] font-semibold tracking-[0.06em] text-sky-100">
-                  {slide.eyebrow}
-                </p>
-
                 {idx === 0 ? (
                   <h1 className="font-display text-[24px] sm:text-[34px] lg:text-[42px] font-semibold leading-[1.12] tracking-[-0.02em] text-white">
                     {slide.title}
