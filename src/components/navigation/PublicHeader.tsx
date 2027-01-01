@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Menu, Phone, X } from "lucide-react";
 import { useState } from "react";
 import { BrandMark } from "@/components/shared/BrandMark";
+import { NavbarSearch } from "@/components/navigation/NavbarSearch";
 import { WhatsAppBookingButton } from "@/components/shared/WhatsAppBookingButton";
 import { ButtonLink } from "@/components/ui/Button";
 import { BUSINESS_CONFIG, PUBLIC_NAV_LINKS } from "@/lib/config/business";
@@ -46,7 +47,8 @@ export function PublicHeader() {
           })}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-4 shrink-0">
+        <div className="hidden lg:flex items-center gap-3 shrink-0">
+          <NavbarSearch />
           <a
             href={BUSINESS_CONFIG.supportPhoneHref}
             className="inline-flex items-center gap-1.5 font-mono text-[13px] text-primary-container hover:text-secondary tabular-nums whitespace-nowrap"
@@ -60,6 +62,7 @@ export function PublicHeader() {
         </div>
 
         <div className="flex lg:hidden items-center gap-2">
+          <NavbarSearch />
           <ButtonLink href="/doctors/" size="sm">
             Book Now
           </ButtonLink>
