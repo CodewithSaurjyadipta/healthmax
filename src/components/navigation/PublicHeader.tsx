@@ -17,7 +17,6 @@ export function PublicHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-outline-variant bg-surface-lowest shadow-[0_2px_10px_rgba(3,78,161,0.06)]">
-      <div className="h-1 w-full bg-gradient-to-r from-[#034ea1] via-[#008f86] to-[#00b7ac]" aria-hidden="true" />
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-4 px-4 md:px-6">
         <BrandMark className="hidden lg:inline-flex shrink-0 whitespace-nowrap" />
         <BrandMark compact className="inline-flex lg:hidden shrink-0 whitespace-nowrap" />
