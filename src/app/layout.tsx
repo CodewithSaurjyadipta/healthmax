@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
-import { DM_Mono, DM_Sans, Hanken_Grotesk } from "next/font/google";
+import { DM_Mono, Montserrat } from "next/font/google";
 import type { ReactNode } from "react";
 import { QueryProvider } from "@/components/providers/QueryProvider";
 import { AuthProvider } from "@/features/auth/AuthProvider";
 import { BUSINESS_CONFIG } from "@/lib/config/business";
 import "./globals.css";
 
-const dmSans = DM_Sans({
+const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const hankenGrotesk = Hanken_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-hanken-grotesk",
+  variable: "--font-montserrat",
   display: "swap",
 });
 
@@ -53,7 +46,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en"
-      className={`${dmSans.variable} ${hankenGrotesk.variable} ${dmMono.variable}`}
+      className={`${montserrat.variable} ${dmMono.variable}`}
     >
       <body>
         <QueryProvider>

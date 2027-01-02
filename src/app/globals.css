@@ -2,57 +2,59 @@
 
 /*
  * HEALTH MAX Diagnostic Centre — Design System Tokens
- * Source of truth: health_max_diagnostic_centre_design_system.md
+ * Palette inspired by Manipal Hospitals (Royal Blue + Healing Teal + Crisp Ice-White)
  */
 @theme {
-  /* Semantic Brand & Status Colors — Harmonized with HEALTH MAX Logo */
-  --color-primary: #0b3c7c;
+  /* Semantic Brand & Status Colors — Manipal Hospitals Royal Blue & Healing Teal */
+  --color-primary: #034ea1;
   --color-on-primary: #ffffff;
-  --color-primary-container: #0d4a97;
-  --color-on-primary-container: #d8e8ff;
+  --color-primary-container: #023e82;
+  --color-on-primary-container: #d9ebff;
 
-  --color-secondary: #0c7f7e;
+  --color-secondary: #008f86;
   --color-on-secondary: #ffffff;
-  --color-secondary-container: #d9f3f2;
-  --color-on-secondary-container: #064444;
+  --color-secondary-container: #dff6f4;
+  --color-on-secondary-container: #004d48;
 
-  --color-tertiary: #201100;
+  --color-accent: #00b7ac;
+
+  --color-tertiary: #1f2937;
   --color-on-tertiary: #ffffff;
-  --color-tertiary-container: #3b2400;
-  --color-on-tertiary-container: #ffddb4;
+  --color-tertiary-container: #e8f1fa;
+  --color-on-tertiary-container: #034ea1;
 
-  --color-success: #16803c;
+  --color-success: #008f6b;
   --color-on-success: #ffffff;
-  --color-success-container: #e6f5ec;
-  --color-warning: #8a5a00;
+  --color-success-container: #e3f7f1;
+  --color-warning: #9a6000;
   --color-on-warning: #ffffff;
-  --color-warning-container: #fdf4e1;
-  --color-error: #c41e3a;
+  --color-warning-container: #fff4df;
+  --color-error: #c61c1a;
   --color-on-error: #ffffff;
   --color-error-container: #fde8ec;
   --color-on-error-container: #8a1026;
 
-  /* Neutrals & Surfaces */
-  --color-background: #faf9fb;
-  --color-on-background: #1b1c1e;
-  --color-surface: #faf9fb;
-  --color-surface-dim: #dbd9dc;
-  --color-surface-bright: #faf9fb;
+  /* Neutrals & Surfaces — Manipal Crisp White Canvas */
+  --color-background: #ffffff;
+  --color-on-background: #17202a;
+  --color-surface: #ffffff;
+  --color-surface-dim: #dce6ef;
+  --color-surface-bright: #ffffff;
   --color-surface-lowest: #ffffff;
-  --color-surface-low: #f4f3f5;
-  --color-surface-container: #efedf0;
-  --color-surface-high: #e9e8ea;
-  --color-surface-highest: #e3e2e4;
-  --color-on-surface: #1b1c1e;
-  --color-surface-variant: #e0e2ea;
-  --color-on-surface-variant: #43474d;
-  --color-outline: #74777e;
-  --color-outline-variant: #c3c6ce;
+  --color-surface-low: #f4f7fd;
+  --color-surface-container: #ebf2fa;
+  --color-surface-high: #e1ebf5;
+  --color-surface-highest: #d5e2ef;
+  --color-on-surface: #17202a;
+  --color-surface-variant: #e6f0f8;
+  --color-on-surface-variant: #445464;
+  --color-outline: #7c90a4;
+  --color-outline-variant: #d2e0ec;
 
-  /* Typography */
-  --font-display: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-hanken-grotesk), "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-label: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  /* Typography — Montserrat matching Manipal Hospitals */
+  --font-display: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-label: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-dm-mono), "DM Mono", ui-monospace, SFMono-Regular, monospace;
 
   /* Restrained Architectural Radii */

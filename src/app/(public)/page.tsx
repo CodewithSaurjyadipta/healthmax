@@ -71,8 +71,8 @@ export default function HomePage() {
       {/* Full-width Responsive Side-Scrolling Hero Poster Carousel */}
       <HeroPosterCarousel />
 
-      {/* Full-width Deep Navy Contact & Helpline Strip matching Stitch */}
-      <section className="bg-primary-container text-on-primary">
+      {/* Full-width Royal Blue to Healing Teal Helpline Strip */}
+      <section className="bg-gradient-to-r from-[#034ea1] via-[#035bb0] to-[#008f86] text-white">
         <div className="mx-auto max-w-[1280px] px-4 md:px-6 py-3 flex flex-col gap-2 md:flex-row md:items-center md:justify-between text-[13px]">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-1.5">
             <a
@@ -133,8 +133,8 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* Full-width Deep Navy Bottom CTA Banner matching Stitch */}
-      <section className="bg-primary-container text-on-primary">
+      {/* Full-width Royal Blue to Teal Bottom CTA Banner */}
+      <section className="bg-gradient-to-r from-[#023e82] via-[#034ea1] to-[#008f86] text-white">
         <div className="mx-auto max-w-[1280px] px-4 md:px-6 py-10 md:py-12 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="space-y-1.5 max-w-xl">
             <h2 className="font-display text-[22px] md:text-[28px] font-semibold text-on-primary">

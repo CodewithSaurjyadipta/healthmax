@@ -7,15 +7,15 @@ export type ButtonSize = "sm" | "md" | "lg";
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    "bg-primary text-on-primary border border-primary hover:bg-primary-container disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
+    "bg-gradient-to-r from-[#034ea1] to-[#00b7ac] text-on-primary border border-transparent hover:from-[#023e82] hover:to-[#008f86] shadow-[0_4px_12px_rgba(3,78,161,0.18)] disabled:bg-none disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
   secondary:
-    "bg-secondary text-on-secondary border border-secondary hover:bg-[#095454] disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
+    "bg-[#034ea1] text-on-primary border border-[#034ea1] hover:bg-[#023e82] hover:border-[#023e82] shadow-[0_4px_12px_rgba(3,78,161,0.16)] disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
   outline:
-    "bg-surface-lowest text-primary-container border border-outline-variant hover:bg-surface-low hover:border-outline disabled:text-outline",
+    "bg-surface-lowest text-[#034ea1] border border-[#00b7ac] hover:bg-gradient-to-r hover:from-[#034ea1] hover:to-[#00b7ac] hover:text-white hover:border-transparent disabled:text-outline",
   ghost:
-    "bg-transparent text-primary-container border border-transparent hover:bg-surface-low disabled:text-outline",
+    "bg-transparent text-[#034ea1] border border-transparent hover:bg-surface-low disabled:text-outline",
   danger:
-    "bg-error text-on-error border border-error hover:bg-[#93000a] disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
+    "bg-[#c61c1a] text-on-error border border-[#c61c1a] hover:bg-[#a51613] disabled:bg-surface-high disabled:text-on-surface-variant disabled:border-outline-variant",
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
