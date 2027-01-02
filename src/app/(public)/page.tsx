@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
+import { GooglePlacesGallery } from "@/features/home/GooglePlacesGallery";
 import { HeroPosterCarousel } from "@/features/home/HeroPosterCarousel";
 import { HomeDynamicSections } from "@/features/home/HomeDynamicSections";
 import { HomeLatestBlogs } from "@/features/home/HomeLatestBlogs";
@@ -109,6 +110,7 @@ export default function HomePage() {
       <div className="mx-auto max-w-[1280px] px-4 md:px-6 py-10 md:py-14 space-y-14 md:space-y-16">
         <QuickBookingBar />
         <HomeDynamicSections />
+        <GooglePlacesGallery />
         <HomeLatestBlogs />
 
         <section className="space-y-6 border-t border-outline-variant pt-14">

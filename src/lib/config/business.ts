@@ -50,6 +50,8 @@ export const BUSINESS_CONFIG = {
   /** Owner's WhatsApp number in international digits only. */
   whatsappNumber: "916033515581",
   supportEmail: "info@healthmaxdiagnostic.com",
+  justdialUrl:
+    "https://www.justdial.com/Agartala/Healthmax-Diagnostic-Opposite-Sbi-Bank-Agartala-Bazar/9999PX381-X381-251117213314-K2S6_BZDET",
   hoursPlaceholder: "Open Daily: 7:30 AM – 10:00 PM",
   homeCollectionCharges: {
     singleVisitInr: 100,
